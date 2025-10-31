@@ -1,0 +1,9 @@
+# Required Libraries for Simple Sound Recognition Project
+numpy
+matplotlib
+tensorflow>=2.9.0
+librosa
+scipy
+scikit-learn
+ipython
+jupyter
